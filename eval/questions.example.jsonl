@@ -1,0 +1,4 @@
+# Example format only. Create eval/questions.jsonl (git-ignored) with questions about YOUR documents.
+{"question": "Bis wann muss man sich zur Pruefung anmelden?", "expected_source": "your_file.pdf", "expected_pages": [12]}
+{"question": "Wie wird eine Abmeldung von einer Pruefung geregelt?", "expected_source": "your_file.pdf"}
+{"question": "Wie hoch ist die Semestergebuehr an einer ganz anderen Universitaet?", "answerable": false}
